@@ -4,15 +4,14 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <meta name="robots" content="noindex, nofollow">
-
     <title>پانویس | Footnote</title>
-
-<link rel="icon" type="image/png" href="/assets/favicon/favicon-96x96.png" sizes="96x96" />
-<link rel="icon" type="image/svg+xml" href="/assets/favicon/favicon.svg" />
-<link rel="shortcut icon" href="/assets/favicon/favicon.ico" />
-<link rel="apple-touch-icon" sizes="180x180" href="/assets/favicon/apple-touch-icon.png" />
-<meta name="apple-mobile-web-app-title" content="Footnote" />
-<link rel="manifest" href="/assets/favicon/site.webmanifest" />
+    <link rel="icon" type="image/png" href="/assets/favicon/favicon-96x96.png" sizes="96x96" />
+    <link rel="icon" type="image/svg+xml" href="/assets/favicon/favicon.svg" />
+    <link rel="shortcut icon" href="/assets/favicon/favicon.ico" />
+    <link rel="apple-touch-icon" sizes="180x180" href="/assets/favicon/apple-touch-icon.png" />
+    <meta name="apple-mobile-web-app-title" content="Footnote" />
+    <link rel="manifest" href="/assets/favicon/site.webmanifest" />
+    <link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400;1,400&display=swap" rel="stylesheet">
 
     <style>
         :root {
@@ -23,8 +22,7 @@
             --muted:   #aaa3b2;
             --accent:  #b69bea;
             --purple:  #8964c4;
-
-            --font: Georgia, "Times New Roman", serif;
+            --font: "EB Garamond", Georgia, serif;
         }
 
         * {
@@ -83,7 +81,10 @@
             font-size: 0.4em;
             color: var(--accent);
             margin-left: 0.1em;
-            vertical-align: super;
+            vertical-align: baseline;
+            position: relative;
+            top: -1.4em;      /* more negative = higher */
+            line-height: 0; 
         }
 
         .subtitle {
